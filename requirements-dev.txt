@@ -1,0 +1,2 @@
+# Optional dependency for validating this skill's YAML frontmatter.
+PyYAML==6.0.3
